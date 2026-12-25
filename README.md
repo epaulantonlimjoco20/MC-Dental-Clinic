@@ -1,5 +1,12 @@
 # M.C. Dental Clinic
 
+[Try the interactive demo](https://ezekel-limjoco.vercel.app/demos/dental/index.html)
+
+[![Interactive Dental demo](Demo.png)](https://ezekel-limjoco.vercel.app/demos/dental/index.html)
+
+Pick a treatment and request a time. Switch to the staff action to confirm it, then reschedule or cancel the visit. This browser simulation uses fictional data and resets on refresh. For an offline preview open [demo/index.html](demo/index.html) from a local copy.
+
+## Original application
 ![Dental preview](Preview.png)
 
 React and Vite frontend with a Next.js API and Supabase schema. This is a collaborative project. Credit the original team and confirm redistribution rights before posting. No live clinic credentials or patient exports should be added.
